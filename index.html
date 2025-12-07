@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleStore | Outfit Recommender</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">StyleStore</div>
+        <ul class="nav-links">
+            <li><a href="#recommender">Outfit Generator</a></li>
+            <li><a href="#shop">Shop All</a></li>
+        </ul>
+    </nav>
+
+    <header id="recommender" class="hero">
+        <div class="hero-content">
+            <h1>Need Inspiration?</h1>
+            <p>Let our AI stylist pick a look for you.</p>
+            <button onclick="generateOutfit()" class="btn-primary">Generate New Outfit</button>
+        </div>
+        
+        <div class="outfit-container" id="outfit-display">
+            <div class="outfit-placeholder">Loading fashion data...</div>
+        </div>
+    </header>
+
+    <main id="shop">
+        <h2>Latest Arrivals</h2>
+        <div class="product-grid" id="product-grid">
+            </div>
+    </main>
+
+    <footer>
+        <p>Powered by Platzi Fake Store API</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
